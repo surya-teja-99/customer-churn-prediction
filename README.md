@@ -93,13 +93,11 @@ tenure, monthly charges, total charges, and month-to-month contract.
 
 ## Charts
 
-In `images/`:
-
-- `churn_by_contract.png` — churn rate by contract type
-- `tenure_distribution.png` — tenure distribution by churn
-- `roc_curve.png` — ROC curves for both models
-- `confusion_matrix.png` — confusion matrix, best model
-- `feature_importance.png` — top 12 features, Random Forest
+![Churn rate by contract type](images/churn_by_contract.png)
+![Tenure distribution by churn](images/tenure_distribution.png)
+![ROC curves for both models](images/roc_curve.png)
+![Confusion matrix, best model](images/confusion_matrix.png)
+![Top 12 features, Random Forest](images/feature_importance.png)
 
 ## Project structure
 
