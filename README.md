@@ -1,5 +1,15 @@
 # Customer Churn Prediction — Telecom
 
+![Python](https://img.shields.io/badge/python-3.12-blue)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+![Dataset: IBM Telco](https://img.shields.io/badge/dataset-IBM%20Telco%20Churn-lightgrey)
+
+**Results at a glance:** Logistic Regression catches **79.7% of churners**
+(ROC-AUC **0.8350**) on 7,032 real telecom customers. Month-to-month
+contracts churn at **42.7%** vs **2.9%** for two-year contracts — the
+biggest lever is getting new, month-to-month customers onto longer
+contracts.
+
 Can we spot which telecom customers are about to leave, early enough to do
 something about it? That is the question this project answers, using real
 customer data and two straightforward, explainable models.
@@ -106,6 +116,17 @@ intervene, while a false alarm only costs a cheap retention offer.
 
 Top drivers (Random Forest feature importance, `images/feature_importance.png`):
 tenure, monthly charges, total charges, and month-to-month contract.
+
+### What to do with it
+
+- **Prioritise** month-to-month customers in their first year, especially
+  on fiber optic and paying by electronic check — that is where churn
+  concentrates.
+- **Intervene early:** a retention offer (longer contract, discount, or
+  support call) before they leave, not after.
+- **Keep the offer cheap:** about half of the customers flagged by the
+  best model do not actually churn, so the offer has to be worth it even
+  when it goes to someone who would have stayed anyway.
 
 ## Charts
 
