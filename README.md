@@ -83,7 +83,8 @@ from the actual run — see `results/metrics.json` and `results/metrics.md`.
 There is a real trade-off here, and it matters for the business: Random
 Forest is more accurate overall, but it only catches 50% of churners.
 Logistic Regression catches 79.7% of them, at the cost of more false alarms
-(309 false positives vs 104). For churn, missing a customer who is about to
+(309 false positives for Logistic Regression, vs 104 for Random Forest).
+For churn, missing a customer who is about to
 leave is usually the more expensive mistake, so recall matters — that is why
 Logistic Regression is the recommended model here, not just because its
 ROC-AUC is slightly higher.
@@ -93,10 +94,24 @@ tenure, monthly charges, total charges, and month-to-month contract.
 
 ## Charts
 
+### Churn rate by contract type
+
 ![Churn rate by contract type](images/churn_by_contract.png)
+
+### Tenure distribution by churn
+
 ![Tenure distribution by churn](images/tenure_distribution.png)
+
+### ROC curves for both models
+
 ![ROC curves for both models](images/roc_curve.png)
+
+### Confusion matrix, best model (Logistic Regression)
+
 ![Confusion matrix, best model](images/confusion_matrix.png)
+
+### Top 12 features, Random Forest
+
 ![Top 12 features, Random Forest](images/feature_importance.png)
 
 ## Project structure
@@ -142,6 +157,11 @@ sqlite3 data/churn.db < analysis.sql
 
 Python 3.12, pandas, scikit-learn, matplotlib, and seaborn. Verified
 end-to-end in a clean virtual environment.
+
+Note: the raw/cleaned data in `data/` and the trained models in `models/`
+are gitignored and not committed, so a fresh clone has neither. Run
+`src/download_data.py` and `src/train.py` above to regenerate both before
+trying to score new customers or re-run the evaluation.
 
 ## Limitations
 
