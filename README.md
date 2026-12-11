@@ -174,9 +174,13 @@ Python 3.12, pandas, scikit-learn, matplotlib, and seaborn. Verified
 end-to-end in a clean virtual environment.
 
 Note: the raw/cleaned data in `data/` and the trained models in `models/`
-are gitignored and not committed, so a fresh clone has neither. Run
-`src/download_data.py` and `src/train.py` above to regenerate both before
-trying to score new customers or re-run the evaluation.
+are gitignored and not committed, so a fresh clone has neither. Run the
+commands above in order to regenerate both: `src/download_data.py` fetches
+the raw data, `src/data_cleaning.py` creates the cleaned data and the
+train/test splits (`data/X_train.csv` and `data/y_train.csv`) that
+`src/train.py` reads, and `src/train.py` then trains and saves the models.
+Skipping `src/data_cleaning.py` will leave `src/train.py` without its input
+files, so do not run `src/train.py` straight after the download.
 
 ## Limitations
 
