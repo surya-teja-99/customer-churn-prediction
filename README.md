@@ -221,3 +221,8 @@ files, so do not run `src/train.py` straight after the download.
 Technology (Jan 2024); BSc Computer Science, Bharath Institute of Higher
 Education and Research (2022).
 GitHub: https://github.com/surya-teja-99
+
+## Related projects
+
+- [DriftWatch](https://github.com/surya-teja-99/DriftWatch) — lightweight ML drift and data-quality monitor for tabular models (PSI, KS statistic, missing/range/unseen-category checks). Use it to check whether the data a churn model is seeing now has drifted from the data it was trained on.
+- [ChurnDataPipeline](https://github.com/surya-teja-99/ChurnDataPipeline) — daily ML data pipeline for churn prediction: CSV ingest, cleaning, a validation gate, and training that only runs when data quality passes.
