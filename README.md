@@ -89,6 +89,21 @@ leave is usually the more expensive mistake, so recall matters — that is why
 Logistic Regression is the recommended model here, not just because its
 ROC-AUC is slightly higher.
 
+### Reading the confusion matrix (test set, 1,407 customers)
+
+Rows are what actually happened, columns are what the model predicted:
+
+| | Predicted: stayed | Predicted: churned |
+|---|---|---|
+| **Actually stayed** | **724** (Logistic Regression) / 929 (Random Forest) | **309** / 104 false alarms |
+| **Actually churned** | **76** / 187 missed churners | **298** / 187 correctly caught |
+
+Logistic Regression misses only 76 of the 374 real churners, while Random
+Forest misses 187 — half of them. That is why Logistic Regression is the
+recommended model for retention work, even though Random Forest is more
+accurate overall: a missed churner is a customer lost with no chance to
+intervene, while a false alarm only costs a cheap retention offer.
+
 Top drivers (Random Forest feature importance, `images/feature_importance.png`):
 tenure, monthly charges, total charges, and month-to-month contract.
 
