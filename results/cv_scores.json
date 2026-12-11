@@ -1,0 +1,10 @@
+{
+  "logistic_regression": {
+    "cv_roc_auc_mean": 0.8457,
+    "cv_roc_auc_std": 0.0192
+  },
+  "random_forest": {
+    "cv_roc_auc_mean": 0.8265,
+    "cv_roc_auc_std": 0.0138
+  }
+}
