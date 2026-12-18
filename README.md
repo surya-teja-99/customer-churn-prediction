@@ -10,6 +10,8 @@ contracts churn at **42.7%** vs **2.9%** for two-year contracts — the
 biggest lever is getting new, month-to-month customers onto longer
 contracts.
 
+![Churn rate by contract type — month-to-month 42.7% vs two-year 2.9%](images/churn_by_contract.png)
+
 Can we spot which telecom customers are about to leave, early enough to do
 something about it? That is the question this project answers, using real
 customer data and two straightforward, explainable models.
